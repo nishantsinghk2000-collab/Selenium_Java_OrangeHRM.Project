@@ -1,0 +1,99 @@
+2026-05-31 00:59:31 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 4 ms.
+2026-05-31 00:59:31 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 4 ms.
+2026-05-31 00:59:31 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-31 00:59:31 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-31 00:59:31 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-31 00:59:31 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-31 00:59:31 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-31 00:59:31 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-31 00:59:31 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-31 00:59:31 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-31 00:59:31 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-31 00:59:31 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-31 00:59:31 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-31 00:59:31 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-31 00:59:31 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-31 00:59:31 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-31 00:59:31 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-31 00:59:31 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 5 ms.
+2026-05-31 00:59:31 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-31 00:59:31 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+2026-05-31 00:59:31 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-31 00:59:31 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-31 00:59:31 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-31 00:59:31 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-31 00:59:31 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-31 00:59:31 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-31 00:59:31 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-31 00:59:31 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-31 00:59:31 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-31 00:59:31 INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-31 00:59:31 INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\nisha\AppData\Local\Temp\testng-eclipse-1027872999\testng-customsuite.xml
+
+2026-05-31 00:59:31 INFO  com.orangeHRM.Base.Baseclass - This is a info massage
+2026-05-31 00:59:31 ERROR com.orangeHRM.Base.Baseclass - This is a error massage
+2026-05-31 00:59:31 FATAL com.orangeHRM.Base.Baseclass - Thismassage is a error massage
+2026-05-31 00:59:31 WARN  com.orangeHRM.Base.Baseclass - Thismassage is a error massage
+2026-05-31 00:59:31 INFO  org.testng.internal.Utils - [Utils] DynamicGraphHelper.createDynamicGraph() took 3 ms.
+2026-05-31 00:59:33 INFO  com.orangeHRM.Base.Baseclass - Chrome driver initialize
+2026-05-31 01:00:28 INFO  com.orangeHRM.Base.Baseclass - Driver instance is created
+2026-05-31 01:00:58 ERROR com.orangeHRM.Base.Baseclass - element is not visibleExpected condition failed: waiting for visibility of element located by By.name: username (tried for 30 second(s) with 500 milliseconds interval)
+2026-05-31 01:00:58 ERROR com.orangeHRM.Base.Baseclass - unable to click elementno such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=148.0.7778.179)
+Build info: version: '4.23.0', revision: '4df0a231af'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [5ed762607997ed58f132032a5862a2e9, findElement {using=name, value=username}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.179, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\nisha\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:65247}, goog:processID: 32448, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:65247/devtoo..., se:cdpVersion: 148.0.7778.179, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 5ed762607997ed58f132032a5862a2e9
+2026-05-31 01:01:28 ERROR com.orangeHRM.Base.Baseclass - element is not visibleExpected condition failed: waiting for visibility of element located by By.name: password (tried for 30 second(s) with 500 milliseconds interval)
+2026-05-31 01:01:28 ERROR com.orangeHRM.Base.Baseclass - unable to click elementno such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=148.0.7778.179)
+Build info: version: '4.23.0', revision: '4df0a231af'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [5ed762607997ed58f132032a5862a2e9, findElement {using=name, value=password}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.179, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\nisha\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:65247}, goog:processID: 32448, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:65247/devtoo..., se:cdpVersion: 148.0.7778.179, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 5ed762607997ed58f132032a5862a2e9
+2026-05-31 01:01:28 ERROR com.orangeHRM.Base.Baseclass - unable to click elementno such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=148.0.7778.179)
+Build info: version: '4.23.0', revision: '4df0a231af'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [5ed762607997ed58f132032a5862a2e9, findElement {using=xpath, value=//button[text()]}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.179, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\nisha\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:65247}, goog:processID: 32448, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:65247/devtoo..., se:cdpVersion: 148.0.7778.179, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 5ed762607997ed58f132032a5862a2e9
+2026-05-31 01:01:59 ERROR com.orangeHRM.Base.Baseclass - element is not visibleExpected condition failed: waiting for visibility of element located by By.xpath: //span[text()='Admin'] (tried for 30 second(s) with 500 milliseconds interval)
+2026-05-31 01:01:59 INFO  com.orangeHRM.Base.Baseclass - Actiondriver instance is closed
+2026-05-31 01:01:59 INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.jq.Main@ae202c6: 26 ms
+2026-05-31 01:01:59 INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.FailedReporter@7d3c09ec: 8 ms
+2026-05-31 01:01:59 INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.XMLReporter@4b74b35: 5 ms
+2026-05-31 01:01:59 INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@37c36608: 5 ms
+2026-05-31 01:01:59 INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@4b0f2299: 5 ms
+2026-05-31 01:01:59 INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.internal.ExitCodeListener@33063f5b: 0 ms
+2026-05-31 01:37:32 [main] INFO  Baseclass - This is a info massage
+2026-05-31 01:37:32 [main] TRACE Baseclass - This is a trace massage
+2026-05-31 01:37:32 [main] DEBUG Baseclass - Thismassage is a error massage
+2026-05-31 01:37:32 [main] WARN  Baseclass - Thismassage is a error massage
+2026-05-31 01:37:33 [main] INFO  Baseclass - Chrome driver initialize
+2026-05-31 01:38:32 [main] INFO  Actiondriverclass - Driver instance is created
+2026-05-31 01:38:39 [main] INFO  Actiondriverclass - Element is visible
+2026-05-31 01:38:42 [main] INFO  Baseclass - Actiondriver instance is closed
+2026-06-05 00:32:51 [main] INFO  Baseclass - This is a info massage
+2026-06-05 00:32:51 [main] TRACE Baseclass - This is a trace massage
+2026-06-05 00:32:51 [main] DEBUG Baseclass - Thismassage is a error massage
+2026-06-05 00:32:51 [main] WARN  Baseclass - Thismassage is a error massage
+2026-06-05 00:33:33 [main] INFO  Actiondriverclass - Driver instance is created
+2026-06-05 00:33:37 [main] INFO  Actiondriverclass - Element is visible
+2026-06-05 00:33:40 [main] INFO  Baseclass - Actiondriver instance is closed
+2026-06-12 01:16:00 [main] INFO  Baseclass - This is a info massage
+2026-06-12 01:16:00 [main] TRACE Baseclass - This is a trace massage
+2026-06-12 01:16:00 [main] DEBUG Baseclass - Thismassage is a error massage
+2026-06-12 01:16:00 [main] WARN  Baseclass - Thismassage is a error massage
+2026-06-12 01:16:29 [main] INFO  Actiondriverclass - Driver instance is created
+2026-06-12 01:16:32 [main] INFO  Actiondriverclass - Element is visible
+2026-06-12 01:16:35 [main] INFO  Baseclass - Actiondriver instance is closed
