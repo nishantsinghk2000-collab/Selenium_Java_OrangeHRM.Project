@@ -14,14 +14,29 @@ import org.openqa.selenium.support.ui.ExpectedConditions;
 import org.openqa.selenium.support.ui.WebDriverWait;
 import io.github.bonigarcia.wdm.WebDriverManager;
 
-public class Waits {
+public class Naukari {
     // REMOVED: The problematic "private static final String TakesScreenshot = null;" line
 
     public static void main(String[] args) throws InterruptedException, IOException {
         
+        // Hard-coded credentials for automated login
+        String username = "nishantsinghk2000@gmail.com";
+        String password = "Nishant@123";
+
         ChromeOptions option = new ChromeOptions(); 
         option.addArguments("--disable-notifications"); 
-        
+
+        // Enable headless via environment variable SELENIUM_HEADLESS=true
+        String headlessEnv = System.getenv("SELENIUM_HEADLESS");
+        if (headlessEnv != null && headlessEnv.equalsIgnoreCase("true")) {
+            // Use modern headless flag and useful switches for CI environments
+            option.addArguments("--headless=new");
+            option.addArguments("--no-sandbox");
+            option.addArguments("--disable-gpu");
+            option.addArguments("--disable-dev-shm-usage");
+            option.addArguments("--window-size=1920,1080");
+        }
+
         WebDriverManager.chromedriver().setup(); 
         ChromeDriver driver = new ChromeDriver(option); 
         
@@ -39,10 +54,10 @@ public class Waits {
         
         // Enter Credentials
         WebElement element1 = wait.until(ExpectedConditions.visibilityOfElementLocated(By.id("usernameField"))); 
-        element1.sendKeys("nishantsinghk2000@gmail.com"); 
+        element1.sendKeys(username);
         
         WebElement element2 = wait.until(ExpectedConditions.visibilityOfElementLocated(By.id("passwordField"))); 
-        element2.sendKeys("Nishant@123");
+        element2.sendKeys(password);
         
         WebElement submitBtn = wait.until(ExpectedConditions.elementToBeClickable(By.xpath("//*[@id='loginForm']/div[2]/div[3]/div/button[1]")));
         submitBtn.click();
