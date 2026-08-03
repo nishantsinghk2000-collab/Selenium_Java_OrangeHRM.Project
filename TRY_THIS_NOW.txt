@@ -1,0 +1,48 @@
+═══════════════════════════════════════════════════════════════════════════════
+                     DO THIS INSTEAD (No Build Project?)
+═══════════════════════════════════════════════════════════════════════════════
+
+If you don't see "Build Project" when right-clicking:
+
+TRY THIS (3 steps):
+───────────────────
+
+1. At TOP of Eclipse, click menu: Project
+   
+2. You'll see a dropdown menu
+   
+3. Click: Build All
+   
+   Done! ✓
+
+
+═══════════════════════════════════════════════════════════════════════════════
+
+EXPECTED RESULT:
+
+   • You'll see a small progress bar at bottom right
+   • It will build your project
+   • Takes 2-5 minutes (first time)
+   • You'll see "Build Complete" or similar
+
+
+═══════════════════════════════════════════════════════════════════════════════
+
+AFTER BUILD COMPLETES:
+
+   1. Close Eclipse
+   
+   2. Go to: C:\Users\nisha\eclipse-workspace\Selenium_Java_OrangeHRM.Project\
+   
+   3. Double-click: 1_validate_cron.bat
+   
+   4. It will now work! ✓
+
+
+═══════════════════════════════════════════════════════════════════════════════
+
+DOESN'T WORK?
+
+   See: NO_BUILD_PROJECT_OPTION.txt (more solutions)
+
+═══════════════════════════════════════════════════════════════════════════════
