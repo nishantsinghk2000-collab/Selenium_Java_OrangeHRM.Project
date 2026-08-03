@@ -97,3 +97,10 @@ Session ID: 5ed762607997ed58f132032a5862a2e9
 2026-06-12 01:16:29 [main] INFO  Actiondriverclass - Driver instance is created
 2026-06-12 01:16:32 [main] INFO  Actiondriverclass - Element is visible
 2026-06-12 01:16:35 [main] INFO  Baseclass - Actiondriver instance is closed
+2026-08-04 01:02:08 [main] INFO  Baseclass - This is a info massage
+2026-08-04 01:02:08 [main] TRACE Baseclass - This is a trace massage
+2026-08-04 01:02:08 [main] DEBUG Baseclass - Thismassage is a error massage
+2026-08-04 01:02:08 [main] WARN  Baseclass - Thismassage is a error massage
+2026-08-04 01:03:33 [main] INFO  Actiondriverclass - Driver instance is created
+2026-08-04 01:03:35 [main] INFO  Actiondriverclass - Element is visible
+2026-08-04 01:03:39 [main] INFO  Baseclass - Actiondriver instance is closed

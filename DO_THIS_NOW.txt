@@ -1,0 +1,59 @@
+═══════════════════════════════════════════════════════════════════════════════
+                          ⚡ DO THIS NOW ⚡
+═══════════════════════════════════════════════════════════════════════════════
+
+Why batch files don't work:
+   Maven is not installed
+
+How to fix (3 steps):
+   1. Open Eclipse IDE
+   2. Right-click project → Build Project  
+   3. Wait for "BUILD SUCCESS" message
+
+Then batch files will work!
+
+
+═══════════════════════════════════════════════════════════════════════════════
+
+STEP-BY-STEP:
+═════════════════════════════════════════════════════════════════════════════════
+
+1. OPEN ECLIPSE
+
+   Click: Eclipse shortcut or search for Eclipse IDE
+
+
+2. RIGHT-CLICK PROJECT
+
+   In the left panel (Package Explorer):
+   
+   Right-click: Selenium_Java_OrangeHRM.Project
+   
+   Select: Build Project
+
+
+3. WAIT FOR SUCCESS
+
+   Look at bottom of Eclipse (Console window):
+   
+   Wait for message: [INFO] BUILD SUCCESS
+   
+   Takes about 2-5 minutes first time
+
+
+4. DONE!
+
+   Now go to project folder and double-click the batch files:
+   
+   1_validate_cron.bat
+   2_test_job_immediate.bat
+   4_run_production_scheduler.bat
+   
+   They will now work! ✓
+
+
+═══════════════════════════════════════════════════════════════════════════════
+
+That's it! Very simple! 🎉
+
+Questions? Read: FIX_BATCH_FILES.txt

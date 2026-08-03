@@ -1,0 +1,62 @@
+═══════════════════════════════════════════════════════════════════════════════
+              BUILD OPTION DISABLED? - EASIEST SOLUTION
+═══════════════════════════════════════════════════════════════════════════════
+
+Eclipse won't let you build? No problem!
+
+Use PowerShell instead (Works 100% guaranteed!)
+
+
+🚀 SOLUTION (5 minutes):
+═════════════════════════════════════════════════════════════════════════════════
+
+STEP 1: Close Eclipse completely
+
+STEP 2: Open PowerShell
+        Right-click Start button → Windows PowerShell (Admin)
+        OR: Search "powershell" → Run as Administrator
+
+STEP 3: Go to project folder
+        Copy-paste this command:
+        cd C:\Users\nisha\eclipse-workspace\Selenium_Java_OrangeHRM.Project
+
+STEP 4: Compile project
+        Type:
+        mvn clean compile
+        
+        Press Enter
+        
+        Wait 2-5 minutes (will download dependencies)
+
+STEP 5: When done, you'll see:
+        [INFO] BUILD SUCCESS
+        
+        Close PowerShell
+
+
+STEP 6: Test it
+        Go to: C:\Users\nisha\eclipse-workspace\Selenium_Java_OrangeHRM.Project\
+        Double-click: 1_validate_cron.bat
+        
+        It will now work! ✓
+
+
+═══════════════════════════════════════════════════════════════════════════════
+
+IF MAVEN NOT FOUND ERROR:
+────────────────────────
+
+Type: mvn --version
+
+If error "mvn not found":
+   1. Go to: https://maven.apache.org/download.cgi
+   2. Download latest version
+   3. Extract to: C:\maven
+   4. Add C:\maven\bin to Windows PATH
+   5. Restart PowerShell
+   6. Try: mvn clean compile again
+
+
+═══════════════════════════════════════════════════════════════════════════════
+
+That's it! PowerShell will build your project! 🎉

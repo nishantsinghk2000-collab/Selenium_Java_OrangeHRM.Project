@@ -1,0 +1,68 @@
+╔════════════════════════════════════════════════════════════════════════════╗
+║                                                                            ║
+║              ✅ BUILD OPTION DISABLED? - MASTER SOLUTION                  ║
+║                                                                            ║
+║                 Use PowerShell Instead (100% Works!)                      ║
+║                                                                            ║
+╚════════════════════════════════════════════════════════════════════════════╝
+
+
+🎯 QUICK ANSWER:
+════════════════════════════════════════════════════════════════════════════════
+
+Eclipse won't build?
+   → Use PowerShell instead!
+   → It's faster and works 100%
+
+
+⏱️ TAKES 5 MINUTES:
+════════════════════════════════════════════════════════════════════════════════
+
+1. Close Eclipse
+
+2. Right-click Windows Start → Open PowerShell (Admin)
+
+3. Copy-paste this command:
+   cd C:\Users\nisha\eclipse-workspace\Selenium_Java_OrangeHRM.Project
+
+4. Copy-paste this command:
+   mvn clean compile
+
+5. Wait for: [INFO] BUILD SUCCESS
+
+6. Done! Test your batch files now!
+
+
+════════════════════════════════════════════════════════════════════════════════
+
+📖 DETAILED GUIDES:
+════════════════════════════════════════════════════════════════════════════════
+
+For more help, read these files:
+
+BUILD_DISABLED_SIMPLE.txt
+   → Quick 1-page reference
+
+BUILD_DISABLED_VISUAL.txt
+   → Visual step-by-step with diagrams
+
+BUILD_DISABLED.txt
+   → Complete guide with 5 solutions
+
+
+════════════════════════════════════════════════════════════════════════════════
+
+✅ AFTER POWERSHELL BUILD COMPLETES:
+════════════════════════════════════════════════════════════════════════════════
+
+1. Go to project folder:
+   C:\Users\nisha\eclipse-workspace\Selenium_Java_OrangeHRM.Project\
+
+2. Double-click: 1_validate_cron.bat
+
+3. It will now work! 🎉
+
+
+════════════════════════════════════════════════════════════════════════════════
+
+THAT'S IT! GO DO IT NOW! 🚀

@@ -1,0 +1,134 @@
+═══════════════════════════════════════════════════════════════════════════════
+                    VISUAL GUIDE - WHERE TO CLICK
+═══════════════════════════════════════════════════════════════════════════════
+
+STEP 1: OPEN ECLIPSE
+
+   Eclipse window looks like this:
+   
+   ┌─────────────────────────────────────────────────────────┐
+   │ File Edit View Project Run Window Help     [_][□][X]   │  ← CLICK Project
+   ├─────────────────────────────────────────────────────────┤
+   │ ☐ Package Explorer                                      │
+   │                                                         │
+   │ ├─ Selenium_Java_OrangeHRM.Project                      │
+   │ │  ├─ src                                               │
+   │ │  ├─ target                                            │
+   │ │  ├─ pom.xml                                           │
+   │ │  └─ .classpath                                        │
+   │ │                                                       │
+   │ ├─ Other Project                                        │
+   │ └─ Another Project                                      │
+   │                                                         │
+   │ ┌──────────────────────────────────────────────────┐   │
+   │ │ [Code shows here]                               │   │
+   │ │                                                  │   │
+   │ └──────────────────────────────────────────────────┘   │
+   │                                                         │
+   │ Console  Problems  ✓ Tasks                              │
+   └─────────────────────────────────────────────────────────┘
+
+
+STEP 2: CLICK "PROJECT" MENU
+
+   At top of Eclipse:
+   
+   ┌────────────────────────────────────┐
+   │ File Edit View Project Run          │
+   │                       ↑             │
+   │                     CLICK HERE      │
+   └────────────────────────────────────┘
+
+
+STEP 3: MENU APPEARS
+
+   When you click "Project", this menu appears:
+   
+   ┌──────────────────────────────┐
+   │ Build All              ← CLICK  │
+   │ Build Project                 │
+   │ Clean                         │
+   │ Build Automatically           │
+   │ Properties                    │
+   │ ...                           │
+   └──────────────────────────────┘
+
+
+STEP 4: CLICK "BUILD ALL"
+
+   ┌──────────────────────────────┐
+   │ Build All          ← CLICK    │
+   │ Build Project                 │
+   │ Clean                         │
+   │ Build Automatically           │
+   │ Properties                    │
+   │ ...                           │
+   └──────────────────────────────┘
+
+
+STEP 5: WAIT FOR BUILD
+
+   At bottom right of Eclipse:
+   
+   Before:
+   ☐  [_________      ]  0%
+   
+   During:
+   ☐  [═════════════  ]  50%
+   
+   After:
+   ☐  [═════════════]  100%
+   ✓ Build Complete!
+
+
+STEP 6: DONE!
+
+   Project has been built
+   Now proceed to test the batch files
+
+
+═══════════════════════════════════════════════════════════════════════════════
+
+DON'T SEE "PROJECT" MENU?
+
+   Try these alternatives:
+   
+   Option A: Look for HAMMER ICON 🔨
+   ─────────────────────────────────
+   Toolbar at top of Eclipse might have a hammer icon
+   Click it to build
+   
+   
+   Option B: USE KEYBOARD SHORTCUT
+   ────────────────────────────────
+   Press: Ctrl + B
+   (This triggers build in most Eclipse versions)
+   
+   
+   Option C: RIGHT-CLICK PROJECT
+   ──────────────────────────────
+   Right-click: Selenium_Java_OrangeHRM.Project
+   
+   Look for:
+   ├─ Build Project
+   ├─ Maven
+   ├─ Properties
+   └─ ...
+   
+   If you see "Maven" → Click Maven → Update Project
+   
+
+═══════════════════════════════════════════════════════════════════════════════
+
+SUMMARY:
+────────
+
+1. Click: Project menu at top
+2. Click: Build All
+3. Wait for build to complete
+4. Close Eclipse
+5. Test batch files
+
+That's it! 🎉
+
+═══════════════════════════════════════════════════════════════════════════════

@@ -1,0 +1,339 @@
+████████████████████████████████████████████████████████████████████████████████
+█                                                                              █
+█          NAUKARI SCHEDULER - COMPLETE COMMAND GUIDE & VERIFICATION          █
+█                                                                              █
+████████████████████████████████████████████████████████████████████████████████
+
+
+════════════════════════════════════════════════════════════════════════════════
+ STEP-BY-STEP: HOW TO VERIFY THE SCHEDULER WORKS (10 minutes)
+════════════════════════════════════════════════════════════════════════════════
+
+
+✅ STEP 1: Validate the Cron Expressions (2 minutes)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+WHY?  Confirm the schedule is set to 9 AM and 1 PM on weekdays
+
+HOW?  Double-click:  1_validate_cron.bat
+      OR run:        mvn exec:java -Dexec.mainClass="SeleniumPractice.CronExpressionValidator"
+
+EXPECT:
+   ✓ Valid Cron Expression
+   
+   9 AM on Weekdays
+   Expression: 0 0 9 ? * MON-FRI
+   ✓ Valid Cron Expression
+   
+   Next 5 execution times:
+     1. 2026-08-04 09:00:00
+     2. 2026-08-05 09:00:00
+     3. 2026-08-06 09:00:00
+     4. 2026-08-07 09:00:00
+     5. 2026-08-08 09:00:00
+   
+   [Same for 1 PM]
+
+RESULT:  ✅ Schedule is correctly configured
+
+
+❌ IF IT FAILS:
+   Shows "INVALID Cron Expression" → There's a syntax error
+   Check: NaukariScheduler.java line 39-40
+   Contact: Support team
+
+
+════════════════════════════════════════════════════════════════════════════════
+✅ STEP 2: Test Job Execution NOW (70 seconds)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+WHY?  Verify the job logic actually works before waiting until 9 AM
+
+HOW?  Double-click:  2_test_job_immediate.bat
+      OR run:        mvn exec:java -Dexec.mainClass="SeleniumPractice.NaukariSchedulerTest" -Dexec.args="immediate"
+
+WHAT HAPPENS:
+   1. Console shows: "Test Mode: IMMEDIATE EXECUTION"
+   2. Browser opens (or runs headless)
+   3. Logs into naukri.com with your credentials
+   4. Navigates to profile
+   5. Refreshes profile
+   6. Takes screenshot
+   7. Saves screenshot with timestamp
+   8. Closes browser
+   9. Console shows: "✓ Test completed"
+   
+   Total time: ~70 seconds
+
+CONSOLE OUTPUT:
+   ✓ Scheduler started successfully
+   📋 Test Mode: IMMEDIATE EXECUTION
+   The job will run RIGHT NOW to test if it works.
+   
+   ✓ Job scheduled
+   ⏰ Next Execution: IMMEDIATELY
+   
+   📊 Job Details:
+      • Class: NaukariJob
+      • Task: Naukri.com profile refresh
+      • Browser: Chrome
+   
+   ⏳ Waiting for job execution...
+   ✓ Test completed. Check 'Logs/app.log' for detailed execution logs.
+
+RESULT:  ✅ Job logic is working
+
+
+❌ IF IT FAILS:
+   Browser won't open     → Install Chrome or check credentials
+   Login failed           → Verify credentials in NaukariJob.java
+   Element not found      → Naukri may have changed their layout
+   Screenshot not saving  → Create folder: C:\Users\nisha\OneDrive\Desktop\Programming\
+
+✅ VERIFY SUCCESS:
+   Check: C:\Users\nisha\OneDrive\Desktop\Programming\
+   Look for: Screenshot_2026-08-03_15-45-23.png (or similar)
+
+
+════════════════════════════════════════════════════════════════════════════════
+✅ STEP 3: Test Scheduler Trigger (OPTIONAL but RECOMMENDED) (2+ minutes)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+WHY?  Verify Quartz scheduler correctly triggers jobs at scheduled times
+      (Without this, you might not trust jobs will run at 9 AM)
+
+HOW?  Double-click:  3_test_scheduler_2min.bat
+      OR run:        mvn exec:java -Dexec.mainClass="SeleniumPractice.NaukariSchedulerTest" -Dexec.args="test"
+
+WHAT HAPPENS:
+   1. Scheduler starts
+   2. Shows: "The job will run in approximately 2 minutes at: 2026-08-03 15:47:23"
+   3. Window shows: "⏳ Waiting for job execution..."
+   4. Counts down the seconds
+   5. After ~2 minutes, job runs AUTOMATICALLY (you don't click anything!)
+   6. Browser opens, logs in, saves screenshot
+   7. Shows: "✓ Test completed"
+
+CONSOLE OUTPUT:
+   ✓ Scheduler started successfully
+   
+   📋 Test Mode: 2-MINUTE DELAY
+   The job will run in approximately 2 minutes at: 2026-08-03 15:47:23
+   Keep this window open to monitor execution.
+   
+   ✓ Job scheduled
+   ⏰ Next Execution: 2026-08-03 15:47:23
+   
+   ⏳ Waiting for job execution...
+      ... still waiting (120 seconds remaining)
+      ... still waiting (110 seconds remaining)
+      [After ~2 minutes, job runs automatically]
+   ✓ Test completed. Check 'Logs/app.log' for detailed execution logs.
+
+RESULT:  ✅ Quartz scheduler is working correctly
+
+
+❌ IF IT FAILS:
+   Scheduler starts but nothing happens
+   → Check system time is correct
+   → Check Logs/app.log for errors
+   → Run: 5_view_logs.bat
+
+
+════════════════════════════════════════════════════════════════════════════════
+✅ STEP 4: Check Execution Logs (1 minute)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+WHY?  See detailed information about job execution
+
+HOW?  Double-click:  5_view_logs.bat
+      OR run:        notepad Logs/app.log
+      OR run (PS):   Get-Content -Path "Logs/app.log" -Tail 50
+
+EXPECT (SUCCESSFUL):
+   [INFO] Starting Naukari Job at: 2026-08-03 15:45:23
+   [INFO] Parent Title: Naukri.com - Home
+   [INFO] Screenshot saved to: C:\Users\nisha\OneDrive\Desktop\Programming\Screenshot_2026-08-03_15-45-23.png
+   [INFO] WebDriver closed
+   [INFO] Naukari Job completed successfully at: 2026-08-03 15:46:45
+
+EXPECT (FAILED):
+   [ERROR] Naukari Job failed with error: [error message]
+   [ERROR] Element not found: //a[text()=' profile']
+
+RESULT:  ✅ Execution logs confirm success or show errors
+
+
+════════════════════════════════════════════════════════════════════════════════
+✅ STEP 5: Run Production Scheduler (Keep it open)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+WHY?  Start the actual scheduler that runs at 9 AM and 1 PM daily
+
+HOW?  Double-click:  4_run_production_scheduler.bat
+      OR run:        mvn exec:java -Dexec.mainClass="SeleniumPractice.NaukariScheduler"
+
+CONSOLE OUTPUT:
+   ✓ Scheduler started successfully
+   Naukari Job scheduled to run at 9:00 AM and 1:00 PM on weekdays
+   Scheduler is now running. Press Ctrl+C to stop.
+
+WHAT NOW?
+   • Keep this window open
+   • Job will run at 9 AM and 1 PM every weekday
+   • You can minimize the window but don't close it
+   • Check logs after each run: 5_view_logs.bat
+
+RESULT:  ✅ Scheduler is running and will execute jobs automatically
+
+
+════════════════════════════════════════════════════════════════════════════════
+ EXPECTED RESULTS BY STEP
+════════════════════════════════════════════════════════════════════════════════
+
+Step 1: Cron Validator
+   ✅ Shows "Valid Cron Expression"
+   ✅ Shows next 5 times at 9 AM and 1 PM on weekdays
+   ✅ Move to Step 2
+
+Step 2: Immediate Test
+   ✅ Browser opens or runs headless
+   ✅ Logs into naukri.com
+   ✅ Screenshot saves (~70 sec total)
+   ✅ Move to Step 3 or 5
+
+Step 3: Scheduler Test (Optional)
+   ✅ Job runs automatically after 2 minutes (no click needed)
+   ✅ Browser opens, screenshot saves
+   ✅ Proves Quartz scheduler works
+   ✅ Move to Step 5
+
+Step 4: Check Logs
+   ✅ Logs show "[INFO] ...completed successfully"
+   ✅ Or show specific errors if failed
+   ✅ Move to Step 5
+
+Step 5: Production Scheduler
+   ✅ Shows "Scheduler is now running"
+   ✅ Job will run at 9 AM and 1 PM automatically
+   ✅ DONE! ✅
+
+
+════════════════════════════════════════════════════════════════════════════════
+ QUICK DECISION TREE
+════════════════════════════════════════════════════════════════════════════════
+
+Does Step 1 (Cron Validator) pass?
+   NO  → Fix cron expression in NaukariScheduler.java
+   YES → Go to Step 2
+
+Does Step 2 (Immediate Test) pass?
+   NO  → Check credentials, Chrome installation, folder permissions
+        Read: HOW_TO_VERIFY.md (Troubleshooting section)
+   YES → Go to Step 5 or try Step 3
+
+Does Step 3 (Scheduler Test) pass?
+   NO  → Check system time, logs for errors
+   YES → Scheduler works! Go to Step 5
+
+Does Step 4 (Check Logs) show success?
+   NO  → Review error messages, fix issues
+   YES → Great! Go to Step 5
+
+Is Step 5 (Production Scheduler) running?
+   NO  → Run 4_run_production_scheduler.bat and keep window open
+   YES → ✅ DONE! Your scheduler is working!
+
+
+════════════════════════════════════════════════════════════════════════════════
+ VERIFICATION CHECKLIST - MARK EACH ONE
+════════════════════════════════════════════════════════════════════════════════
+
+Run all 5 tests and check the boxes:
+
+   ☐ Cron Validator shows "✓ Valid Cron Expression"
+   ☐ Immediate Test: Browser opens and screenshot saves
+   ☐ Scheduler Test: Job runs after 2 minutes automatically
+   ☐ Logs show: "[INFO] ...completed successfully"
+   ☐ Screenshots exist in: C:\Users\nisha\OneDrive\Desktop\Programming\
+   ☐ Production Scheduler running: "Scheduler is now running"
+
+✅ ALL CHECKED = Your scheduler is 100% working!
+
+
+════════════════════════════════════════════════════════════════════════════════
+ MANUAL COMMANDS (If Not Using Batch Files)
+════════════════════════════════════════════════════════════════════════════════
+
+Step 1: Validate Cron
+   mvn compile
+   mvn exec:java -Dexec.mainClass="SeleniumPractice.CronExpressionValidator"
+
+Step 2: Test Immediately
+   mvn compile
+   mvn exec:java -Dexec.mainClass="SeleniumPractice.NaukariSchedulerTest" -Dexec.args="immediate"
+
+Step 3: Test Scheduler
+   mvn compile
+   mvn exec:java -Dexec.mainClass="SeleniumPractice.NaukariSchedulerTest" -Dexec.args="test"
+
+Step 5: Production
+   mvn compile
+   mvn exec:java -Dexec.mainClass="SeleniumPractice.NaukariScheduler"
+
+View Logs (PowerShell):
+   Get-Content -Path "Logs/app.log" -Tail 50
+
+
+════════════════════════════════════════════════════════════════════════════════
+ FINAL CHECKLIST
+════════════════════════════════════════════════════════════════════════════════
+
+Before you're truly done:
+
+✅ All 5 tests above pass successfully
+✅ Production scheduler is running
+✅ Window is kept open (don't close it)
+✅ You checked logs and saw success messages
+✅ Screenshots were saved with timestamps
+
+If all above are YES → Your scheduler is working perfectly! 🎉
+
+
+════════════════════════════════════════════════════════════════════════════════
+ TROUBLESHOOTING QUICK REFERENCE
+════════════════════════════════════════════════════════════════════════════════
+
+Issue: Chrome not found
+   Solution: Install Chrome from https://www.google.com/chrome/
+
+Issue: Login fails
+   Solution: Update credentials in NaukariJob.java (line 28-29)
+
+Issue: Element not found
+   Solution: Update XPath selectors in NaukariJob.java
+
+Issue: Screenshot not saving
+   Solution: Create folder C:\Users\nisha\OneDrive\Desktop\Programming\
+
+Issue: Scheduler doesn't run jobs
+   Solution: Check system time, verify window is open, check logs
+
+Full troubleshooting: See HOW_TO_VERIFY.md
+
+
+════════════════════════════════════════════════════════════════════════════════
+ SUMMARY
+════════════════════════════════════════════════════════════════════════════════
+
+Total verification time:    ~10 minutes
+Number of tests to run:     5 (4 required + 1 optional)
+Final result:               ✅ Scheduler running automatically
+
+Your job will now run:
+   Every weekday at 9:00 AM
+   Every weekday at 1:00 PM (13:00)
+
+Done! 🎉
+
+════════════════════════════════════════════════════════════════════════════════
